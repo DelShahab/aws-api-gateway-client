@@ -1,0 +1,9 @@
+# These owners will be the default owners for everything in the repo
+* @yourusername
+
+# Specific ownership for workflows
+/.github/workflows/ @yourusername
+
+# Security related files
+/src/main/java/com/example/awsapigateway/security/ @yourusername
+/src/main/java/com/example/awsapigateway/config/SecurityConfig.java @yourusername
